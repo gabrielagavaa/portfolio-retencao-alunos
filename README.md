@@ -19,9 +19,9 @@ Este projeto tem como objetivo analisar dados fictícios de solicitações de ca
 - **DAX:** criação de medidas e indicadores.
 
 # Estrutura do projeto
-- sql/: scripts de criação e consultas do banco de dados.
-- dados/: arquivos CSV com dados fictícios.
-- power-bi/: arquivo do dashboard e imagens das análises.
+- sql: scripts de criação e consultas do banco de dados.
+- dados: arquivos CSV com dados fictícios.
+- power-bi: arquivo do dashboard e imagens das análises.
 
 # Observação
 Todos os dados utilizados neste projeto são fictícios e foram criados exclusivamente para fins de estudo e demonstração de habilidades técnicas.
